@@ -16,7 +16,7 @@ A modular, console-based Python chatbot featuring keyword-aware rule matching, r
 
 ## How to Run
 ```bash
-git clone https://github.com
+git clone https://github.com/kenenisabebe15-sudo/CodeAlpha_BasicChatbot.git
 cd CodeAlpha_BasicChatbot
 python chatbot.py
 ```
